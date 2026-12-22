@@ -1,5 +1,7 @@
 # The prompt
 
+Before you start: install the skill this prompt uses with `npx -y skills add StarKnightt/world-taste -y`, then read its SKILL.md and follow it.
+
 The Golden Line was built by Claude Sonnet Next in Claude Code. Everything below is what was typed,
 unedited.
 
@@ -31,7 +33,7 @@ time slowly goes from golden hour to sunset to dusk with the train's lights turn
 
 realism over cartoon. it must look beautiful in the first second.
 
-before building: use the world-taste skill (C:\Users\prase\.claude\skills\world-taste\SKILL.md) but don't wait for my answers, pick the dials yourself. download 6-10 real reference photos of trains in golden-hour countryside into refs\.
+before building: use the world-taste skill (github.com/StarKnightt/world-taste) but don't wait for my answers, pick the dials yourself. download 6-10 real reference photos of trains in golden-hour countryside into refs\.
 
 critic loop: a separate critic compares screenshots of each camera against refs\ side by side and lists what looks fake or ugly. fix and repeat. max 5 rounds. keep 60fps on an RTX 4060.
 ```
